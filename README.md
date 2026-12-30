@@ -1,4 +1,1 @@
-# SSQ-Permum
-Best For Everything 100% Free (Easy Hacking)
-
-## SSQ (Source Server Quantum)
+# SSQ-PERMUM FREE FOR ALL
